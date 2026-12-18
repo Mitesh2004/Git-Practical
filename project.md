@@ -7,3 +7,8 @@ A smart home automation system using ESP32 and IoT technology.
 - Remote appliance control
 - Temperature monitoring
 - Wi-Fi communication
+
+## Additional Features
+- Automatic light control
+- Smart security monitoring
+- Real-time sensor monitoring
